@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">CamLayer</string>
+    <string name="permission_title">Enable Live Camera</string>
+    <string name="permission_subtitle">Overlay YouTube videos, a full web browser, teleprompter notes, and reference images directly onto your camera viewfinder.</string>
+    <string name="permission_grant_button">Allow Camera</string>
+    <string name="permission_continue_studio">Continue in Studio Mode</string>
+    <string name="permission_settings_button">Open App Settings</string>
+    <string name="camera_unavailable_hint">Camera preview unavailable on this device. Studio canvas is active.</string>
+    <string name="add_feed_title">Add Overlay</string>
+    <string name="add_feed_placeholder">Paste YouTube URL, Short, Live link, or 11-char ID</string>
+    <string name="error_invalid_youtube_url">Enter a valid YouTube URL or 11-character video ID.</string>
+    <string name="error_invalid_web_url">Enter a valid website address (https://...) or search term.</string>
+    <string name="empty_overlay_hint">Tap + Add to overlay a YouTube feed, full browser, note, or image.</string>
+    <string name="layers_title">Active Layers</string>
+    <string name="presets_title">Studio Scenes</string>
+    <string name="settings_title">Viewfinder Settings</string>
+    <string name="browser_title">In-App Browser</string>
+    <string name="browser_url_hint">Search or enter website URL</string>
+    <string name="note_title">Text / Teleprompter Note</string>
+    <string name="cd_flip_camera">Switch front or back camera</string>
+    <string name="cd_toggle_torch">Toggle camera flashlight</string>
+    <string name="cd_toggle_grid">Cycle viewfinder grid guide</string>
+    <string name="cd_clean_preview">Hide controls for clean preview</string>
+    <string name="cd_show_hud">Show studio controls</string>
+    <string name="cd_open_layers">Open active video layers</string>
+    <string name="cd_open_presets">Open saved studio scenes</string>
+    <string name="cd_open_settings">Open viewfinder settings</string>
+    <string name="cd_open_browser">Open full in-app browser</string>
+    <string name="cd_add_feed">Add overlay to camera</string>
+    <string name="cd_paste_clipboard">Paste link from clipboard</string>
+    <string name="cd_resize_handle">Drag to resize overlay</string>
+    <string name="cd_rotate_handle">Drag to rotate overlay</string>
+    <string name="cd_move_handle">Drag to move overlay</string>
+    <string name="cd_undo">Undo last layout change</string>
+    <string name="cd_redo">Redo layout change</string>
+    <string name="cd_ghost_frame">Capture or toggle camera ghost reference frame</string>
+</resources>

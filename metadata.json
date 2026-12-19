@@ -1,0 +1,6 @@
+{
+  "name": "CamLayer",
+  "description": "Real-time mobile camera viewfinder with freely draggable, resizable, rotatable, and transparent YouTube video feed overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
